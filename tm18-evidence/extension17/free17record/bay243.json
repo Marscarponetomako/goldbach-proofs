@@ -1,0 +1,11 @@
+{
+  "case": 243,
+  "centre": "0RA0RD---1LB1RC1RL0LN0RD1LP1LE1LQ1RF0RG1LN0LH1LI0LI0LJ0RC1RM0LF0RF1RA1RP0RM1RG1LH1RD0RK1RM0RO1LB0LF0LE??????",
+  "filename": "free17-243.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 36566,
+  "residual": 0,
+  "by_kind": {},
+  "proof_sha256": "0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275"
+}

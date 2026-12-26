@@ -1,0 +1,15 @@
+{
+  "case": 9,
+  "centre": "0RK1RM---1RM1RC1RL0LN0RD1LP1LE1LQ1RF0LP1LG0RH1LN0LI1LJ0LJ0LB0LF0RF1RO1RP0RM1RH1LI1RD0RO0RD0RA1LG0LF0LE??????",
+  "filename": "new17-3-9.log",
+  "ball": 2,
+  "covered": 13810134528,
+  "examined": 88873257,
+  "residual": 270,
+  "by_kind": {
+    "C": 246,
+    "D": 21,
+    "F": 3
+  },
+  "proof_sha256": "338010ec13109c4cca0ba894570e1c9dd5656bcde07c131d213fe9094fbf3612"
+}

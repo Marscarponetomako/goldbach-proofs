@@ -1,0 +1,15 @@
+{
+  "case": 13,
+  "centre": "0RL1RN---1RD1RC1RM0LB0RD1LP1LE1LQ1RF0LP1LG0RH1LB0LI1LJ0LJ0LK0RC1RN0LF0RF1RO1RP0RN1RH0RO0RD0RA1LG0LF0LE??????",
+  "filename": "new17-3-13.log",
+  "ball": 2,
+  "covered": 13810134528,
+  "examined": 37412599,
+  "residual": 8517,
+  "by_kind": {
+    "C": 8498,
+    "D": 18,
+    "F": 1
+  },
+  "proof_sha256": "28ab0a5112d236147816eea207d40d6844d1910cb91d21029ad9e10302946ef5"
+}

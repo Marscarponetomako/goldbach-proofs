@@ -1,0 +1,13 @@
+{
+  "case": 289,
+  "centre": "0LF0LE---???1RC1RM0LO0RD1LR1LE1LA1RF0LR1LG0RH1LO0LI1LJ0LJ0LK0RC1RN0LF0RF1RP1RR0RN1RH1LI1RD0RP0RD0RL1RN0RQ1LG",
+  "filename": "free17-289.log",
+  "ball": 2,
+  "covered": 203789952,
+  "examined": 4373246,
+  "residual": 12,
+  "by_kind": {
+    "C": 12
+  },
+  "proof_sha256": "ef324e956c23b084aed6db6e6a38601c85a2624c3594bf03a57addf10aee269d"
+}

@@ -1,0 +1,14 @@
+{
+  "case": 136,
+  "centre": "0LA0LJ---???1RC1RL0LN0RD1LQ1LE1LR1RF0LQ1LG0RH1LN0LI1LA0RC1RM0LF0RF1RO1RQ0RM1RH1LI1RD0RO0RD0RK1RM0RP1LG0LF0LE",
+  "filename": "free17-136.log",
+  "ball": 2,
+  "covered": 203789952,
+  "examined": 4528736,
+  "residual": 45,
+  "by_kind": {
+    "C": 44,
+    "D": 1
+  },
+  "proof_sha256": "ebe85e4b3058d505bfac26679cd13eb4705261d9994f855e28ee3c536575027d"
+}

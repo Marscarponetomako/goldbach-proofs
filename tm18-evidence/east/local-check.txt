@@ -1,0 +1,13 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'TerminalRank.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfMemory.Leg.copy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfMemory.Leg.split' depends on axioms: [propext, Quot.sound]
+'CrossRay.first' depends on axioms: [propext, Quot.sound]
+'East.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'East.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'East.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'East.leanRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'East.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'East.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'East.frozen' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,14 @@
+{
+  "case": 153,
+  "centre": "0RC1RM---???1RC1RL0LN0RD1LQ1LE1LR1RF0LQ1LG0RH1LN0LI1LJ0LJ0LA0LF0RF1RO1RQ0RM1RH1LI1RD0RO0RD0RK1RM0RP1LG0LF0LE",
+  "filename": "free17-153.log",
+  "ball": 2,
+  "covered": 203789952,
+  "examined": 6111965,
+  "residual": 6,
+  "by_kind": {
+    "D": 3,
+    "C": 3
+  },
+  "proof_sha256": "eb9ae1270376b4641eacca23dace602cbda196a1c3767276a48d3661e6e37081"
+}

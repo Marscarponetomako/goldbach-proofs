@@ -1,0 +1,9 @@
+parts 768 of 4608 residual 70439
+parts 1536 of 4608 residual 712105
+parts 2304 of 4608 residual 712105
+parts 3072 of 4608 residual 1179844
+parts 3840 of 4608 residual 1610585
+parts 4608 of 4608 residual 2009995
+Ledger SHA256 9d2bb8e4e56e310950658e20cf8f79e4b76cd9e4231a43d06518ceffe08f3045
+Tables 357187995368 residual 2009995 {'dfa': 1974742, 'exact': 30588, 'escape': 4638, 'rev': 25, 'cross': 2}
+All residual certificates verified

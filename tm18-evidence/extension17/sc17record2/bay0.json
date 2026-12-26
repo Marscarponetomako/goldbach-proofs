@@ -1,0 +1,14 @@
+{
+  "case": 0,
+  "centre": "0RL1RN---???1RC1RM0LO0RD1LQ1LE1LR1RF0LQ1LG0RH1LO0LI1LJ0LJ0LK0RC1RN0LF0RF1RP1RQ0RN1RH1LI1RD0RP0RD0RA1LG0LF0LE",
+  "filename": "new17-2-0.log",
+  "ball": 2,
+  "covered": 203789952,
+  "examined": 5505199,
+  "residual": 54,
+  "by_kind": {
+    "C": 45,
+    "D": 9
+  },
+  "proof_sha256": "07d71a32d3edb343bc8451796ce64b5d9ad62abd8c2052c8bc4a83ce7b248722"
+}

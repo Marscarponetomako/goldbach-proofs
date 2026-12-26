@@ -1,0 +1,11 @@
+{
+  "case": 57,
+  "centre": "1LP1LA---1LH1RC1RK0LM0RD1LQ1RE0LP1LF0RG1LM0LH0LI0RC1RL0LE0RE1RN1RP0RL1RG1LB1RD0RN0RD0RJ1RL0RO1LF0LE0LA??????",
+  "filename": "free17-57.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 98336,
+  "residual": 0,
+  "by_kind": {},
+  "proof_sha256": "0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275"
+}

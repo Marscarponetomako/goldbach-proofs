@@ -1,0 +1,11 @@
+{
+  "case": 274,
+  "centre": "0RP1LF---0RB1RC1RL1LA1LD1LQ1RE0LA1LF0RG1LN0LH1LI0LI0LJ0RC1RM0LE0RE1RO1RA0RM1RG1LH1RB0RO0RB0RK1RM0LE0LD??????",
+  "filename": "free17-274.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 97626,
+  "residual": 0,
+  "by_kind": {},
+  "proof_sha256": "0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275"
+}

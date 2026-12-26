@@ -1,0 +1,14 @@
+{
+  "case": 272,
+  "centre": "0RQ1LG---???1RC1RM0LO0RD1LA1LE1LR1RF0LA1LG0RH1LO0LI1LJ0LJ0LK0RC1RN0LF0RF1RP1RA0RN1RH1LI1RD0RP0RD0RL1RN0LF0LE",
+  "filename": "free17-272.log",
+  "ball": 2,
+  "covered": 203789952,
+  "examined": 4065958,
+  "residual": 7,
+  "by_kind": {
+    "C": 5,
+    "D": 2
+  },
+  "proof_sha256": "8cc0518aae7db62f8f4027aba901b367896a5e383dc68120d01fffd76679dda9"
+}

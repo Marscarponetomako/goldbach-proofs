@@ -1,0 +1,13 @@
+{
+  "case": 141,
+  "centre": "0LA0LI---1LB1RC1RK0LM0RD1LP1LE1LQ1RF0RG1LM0LH1LA0RC1RL0LF0RF1RN1RP0RL1RG1LH1RD0RN0RD0RJ1RL0RO1LB0LF0LE??????",
+  "filename": "free17-141.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 102880,
+  "residual": 1,
+  "by_kind": {
+    "F": 1
+  },
+  "proof_sha256": "8f509b91606a5bcd38b81faa4f20227d599f4f68fe3c34207989a8de0d590316"
+}

@@ -1,0 +1,17 @@
+{
+  "case": 0,
+  "centre": "0RL1RN---???1RC1RM0LO0RD1LQ1LE1LR1RF0LQ1LG0RH1LO0LI1LJ0LJ0LK0RC1RN0LF0RF1RP1RQ0RN1RH1LI1RD0RP0RD0RA1LG0LF0LE",
+  "filename": "new17-3-0.log",
+  "ball": 3,
+  "covered": 154409028480,
+  "examined": 3944270598,
+  "residual": 62786,
+  "by_kind": {
+    "C": 48864,
+    "F": 5406,
+    "D": 8192,
+    "R": 304,
+    "N": 20
+  },
+  "proof_sha256": "040c0fedd839e647f8796443e92d7df76ee1485237b73bae391823c70dab54b5"
+}

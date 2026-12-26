@@ -1,0 +1,264 @@
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+[1/41] Bounds.lean sha256 45cf376bf3b82895eca1fc3604f6ea6d9fa80eb764e7a2bff2badaac1d9ca471
+'GoldbachTM.Indexed.reaches_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Macro.tick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Macro.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Macro.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Macro.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Macro.bothPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Kernel19.kernel_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Kernel19.kernel_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Join19.initial_boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.Join19.universal19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GoldbachTM.exact19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.primeRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.example1009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.many1009' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.group_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.billion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.tradeRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.needNineteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Excursion.prime_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.pumpCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairOrder.noLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairOrder.distinctTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.local331' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.local1000003' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.local1000000007' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.profileAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Directional.statesFromCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.distribution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.both_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.stress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.runCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.timeForStates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DoubleCuts.ladder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.exposed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.erased' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.notSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.notStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.twoKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Fresh.primeKeys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.conserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channel.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Channel.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exterior.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exterior.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Exterior.noSpeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.dependent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.rankThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.twoForks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.riseMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.noLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.forkFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.excursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.choose_driver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.branching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.footPrint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corridor.million' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.twoAtOnce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.noLinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.discounted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.nonlineTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Productive.Wide.allTables' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.filmed' depends on axioms: [propext]
+'ClockRank.expanded' depends on axioms: [propext, Quot.sound]
+'ClockRank.localConflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.cert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.factorBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.cannotCopy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.forkFromKey' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.tapeRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.turnRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.fullRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.allCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.arbitrary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.noCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.directionalPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.primorialBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.uniqueRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TerminalRank.forcing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.boundStates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.traffic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.stressTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MassRank.feedback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DownRank.gapAP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DownRank.repeatShape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DownRank.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.highUp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClockRank.highDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoRay.movie' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoRay.arbitrarilyLate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoRay.fullHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoRay.noRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoRay.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoRay.onLegal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NoRay.onPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseSpace.lastLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Sensitive.coupled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.aliveSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.lastSeven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.encode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.reverseOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.eliminate3' does not depend on any axioms
+'SmallRun.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateRange.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateRange.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateRange.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Bounds 142.19
+[2/41] RegularWord.lean sha256 feafe747d83d6032c8033d7cdc2553c182c4d5524c0710793d2c25ce4880d471
+'SmallRun.Regular.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.Regular.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RegularWord 16.67
+[3/41] RegularCheck.lean sha256 8689709c186861c4d945521ac759a3554e5800e9759c8025de317b5ac1c4d3bb
+'SmallRun.Regular.validate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.Regular.newVec' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RegularCheck 11.89
+[4/41] RegularMotion.lean sha256 79765a9393103cc0ef38dd142daadc323df941971e95aaf047b0619ea7ea5200
+'SmallRun.Regular.backwards' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RegularMotion 12.31
+[5/41] RegularTasks.lean sha256 10708d052c7b36cff10c956703b2719a1ca1b0d31cb83d680c37cdead7765429
+'SmallRun.Regular.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RegularTasks 11.41
+[6/41] RegularGate.lean sha256 eed6bfc2926af67d7621bf61a24ad36b530e77620ac1ff48f2b733bb4a457bbd
+'SmallRun.Regular.closeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SmallRun.Regular.cases16' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RegularGate 11.55
+[7/41] RegularBridge.lean sha256 05b5d48fd768f4d155d83037e0afd3ef5956f2af33fe1646990a5d4e8c003f8f
+'SmallRun.Regular.fiveTests' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RegularBridge 11.69
+[8/41] RegularLower.lean sha256 803235b156ac31bc8aed2c2e9b26b4fed921d0b23696c02b62fbe24b6fbb4ffb
+'SmallRun.Regular.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK RegularLower 11.45
+[9/41] GateTrivial.lean sha256 c091a728550d2e0bbd7351cebd679065a61dc7a283bd4147ab44ae7992bc50c7
+OK GateTrivial 11.08
+[10/41] Gate83.lean sha256 9f8fa7d960f13287010fd046e0f9db857beacc0358461b6c37ef1975c17b0b13
+'SmallRun.Regular.r83' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate83 54.31
+[11/41] Gate8C.lean sha256 8db2d6befdad649aae3f1f501fd3fa72bc5370d83a37c4520c6491a63fe8810b
+'SmallRun.Regular.r8c' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate8C 13.78
+[12/41] Gate8D.lean sha256 9b78d59762f93014c127f81e4f968ff45dfd79d1d7a8dd2973104a6e47521c06
+'SmallRun.Regular.r8d' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate8D 66.8
+[13/41] Gate8E.lean sha256 693d1dd39d4927e3d7243b4f828795fb64e93036462d7a5be8f352f2b28795e6
+'SmallRun.Regular.r8e' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate8E 18.98
+[14/41] Gate8F.lean sha256 6fe0c513627fdc348078829b4198dadb7a26318a3856fbe08c38a595446ad70e
+'SmallRun.Regular.r8f' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate8F 75.56
+[15/41] Gate92.lean sha256 ea0f4c616010a09252dab8d5a728aaebe9274dcd88f7d8345f34653e4f406930
+'SmallRun.Regular.r92' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate92 65.28
+[16/41] Gate93.lean sha256 cf3f58803671cee140ad64f8decab98820753dc35ff1e1defd76dd84991e054e
+'SmallRun.Regular.r93' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate93 193.56
+[17/41] Gate96.lean sha256 76a688387f6ed4a855bad811f5fdd9b2741f27c4c402ce918574bf23116c1148
+'SmallRun.Regular.r96' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate96 57.5
+[18/41] Gate97.lean sha256 e81ae9a4d43714a7e7e3c35f950acd045ce44df51e77b817511cc137328abfdf
+'SmallRun.Regular.r97' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate97 148.88
+[19/41] Gate9A.lean sha256 665e67804064a322033c22e605066a3d796fa453794c873959e25140a3fb7e85
+'SmallRun.Regular.r9a' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate9A 29.83
+[20/41] Gate9B.lean sha256 80446520c8f470bd31979702d63de8825a08565a08905c19c246fcb83ffb85bf
+'SmallRun.Regular.r9b' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate9B 78.06
+[21/41] Gate9C.lean sha256 299222ca5674328b1a0f6864c266b0c137ca9036af85bab902bf4736973881e2
+'SmallRun.Regular.r9c' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate9C 84.23
+[22/41] Gate9D.lean sha256 e5487c7a2d06bd9779ab50aa55b81da01edcc2009d7e5815bb006459b917b9cf
+'SmallRun.Regular.r9d' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate9D 217.56
+[23/41] Gate9E.lean sha256 b1c1af7cd956ef673e200906dc4ce5b183274ade7cb07b5ec246f38ac8f2b130
+'SmallRun.Regular.r9e' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate9E 63.77
+[24/41] Gate9F.lean sha256 a5dae2e20f634d98ecf6418eb29faf4c4229993e78729ae2a46ad62e161e3865
+'SmallRun.Regular.r9f' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate9F 208.19
+[25/41] GateA1.lean sha256 f01573c8fd5447eb97a8741d81573b96a8b2a464edf7964f614e958d873c6ba7
+'SmallRun.Regular.ra1' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateA1 59.12
+[26/41] GateAC.lean sha256 ec57e87a8f331d877d49df236f938172fc2dcde1911fbda294b285dc9e234f62
+'SmallRun.Regular.rac' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateAC 18.58
+[27/41] GateAD.lean sha256 8b53a3533608552b0e3a70eba553ff89e53d801367a127c0e2dbc10733614ba3
+'SmallRun.Regular.rad' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateAD 76.8
+[28/41] GateAE.lean sha256 b63c9c60fdf61b845d09b8c32551184612f4e409dd26bfc2ff4e11e0def980f1
+'SmallRun.Regular.rae' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateAE 14.22
+[29/41] GateAF.lean sha256 6a181d53bfdb6ca3e7f5ab1c1e17e2260f8adcc49620b3678844d0657a2e65b4
+'SmallRun.Regular.raf' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateAF 68.31
+[30/41] GateB0.lean sha256 fc493faf1ba5548d51f4182894155639c5fcfd0c8bafb8fac7cc3f5ad7f872e0
+'SmallRun.Regular.rb0' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateB0 56.73
+[31/41] GateB1.lean sha256 a177c12db972714e78ed53f29b877e7180c99fbcbd3fa72d5a7bac68ed3e137b
+'SmallRun.Regular.rb1' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateB1 180.47
+[32/41] GateB4.lean sha256 03d81e113e7ee1c1b1000125b3d5d2acdcc5d123d903570a24818fcb04d0de21
+'SmallRun.Regular.rb4' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateB4 55.98
+[33/41] GateB5.lean sha256 fdb255dfa83a199d9a3b841d6a8780f74ad550a1bebc2b704f5ea569ba436542
+'SmallRun.Regular.rb5' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateB5 202.06
+[34/41] GateB8.lean sha256 5a1788a4ed1d671e42846d43ec8007f0eee090cfe77189d9c4d7ed6ad0c7f30e
+'SmallRun.Regular.rb8' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateB8 62.48
+[35/41] GateB9.lean sha256 b41c27a1ab03ceb6d1fba88a86d367582c4b70645b88b1c82f80808b421567f8
+'SmallRun.Regular.rb9' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateB9 184.55
+[36/41] GateBC.lean sha256 493cde9a7e2cb98d9c6e673aebff4620ba2805929361a2ab59ace427f6076b01
+'SmallRun.Regular.rbc' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateBC 85.72
+[37/41] GateBD.lean sha256 932912a336596fac10588d46a6c8be3492db05f8d090af9a3b33a71324d70016
+'SmallRun.Regular.rbd' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateBD 405.69
+[38/41] GateBE.lean sha256 94ae0bd6f25286a1c4473b32b04e86a9bd5da940bd148a724162dcda219e2288
+'SmallRun.Regular.rbe' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateBE 205.44
+[39/41] GateBF.lean sha256 f9d72ed9497293c2d85f7aa8541d9f883411a21215c6687d08c86c6021792a9d
+'SmallRun.Regular.rbf' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK GateBF 353.8
+[40/41] Complete4.lean sha256 e1893ae88a6e01f179d6a2c7a84a42d1a11aa1cc6ddf6d2b3895fc587c44ae56
+'SmallRun.Regular.complete4' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Complete4 31.02
+[41/41] BoundsFive.lean sha256 67ff72b08922bdb40d2cc65a0af8c74ff5c8a5a03804286c13e915155f38b29c
+'StateRange.lowerFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateRange.noFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StateRange.boundsFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BoundsFive 30.08
+PASS StateRange.boundsFive

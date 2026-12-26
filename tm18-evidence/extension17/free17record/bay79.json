@@ -1,0 +1,13 @@
+{
+  "case": 79,
+  "centre": "1LQ1RA---1RG1RC1RL0LM0RD1LP1LE0LP1LF0RG1LM0LH1LI0LI0LJ0RC1RB0LA0RA1RN1RP1LH1RD0RN0RD0RK1RB0RO1LF0LA0LE??????",
+  "filename": "free17-79.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 137457,
+  "residual": 22,
+  "by_kind": {
+    "C": 22
+  },
+  "proof_sha256": "2882c55491cd0eb00faeaec2958b251aaf82eead8a4da0ba19ae2de5584ae943"
+}

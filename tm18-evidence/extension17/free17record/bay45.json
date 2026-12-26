@@ -1,0 +1,14 @@
+{
+  "case": 45,
+  "centre": "0LM0RA---1RG1RC1RL1LP1LD1LQ1RE0LP1LF0RG1LM0LH1LI0LI0LJ0RC1RB0LE0RE1RN1RP1LH1RA0RN0RA0RK1RB0RO1LF0LE0LD??????",
+  "filename": "free17-45.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 26271,
+  "residual": 24,
+  "by_kind": {
+    "D": 2,
+    "C": 22
+  },
+  "proof_sha256": "0aa95e7213e6576f1eba79de22c7cee560d107d4130806ce8d5ab2b7feea0f40"
+}

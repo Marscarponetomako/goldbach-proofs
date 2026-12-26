@@ -1,0 +1,11 @@
+{
+  "case": 288,
+  "centre": "0RQ1LG---0LE1RC1RM0LO0RD1LA1LE1LB1RF0LA1LG0RH1LO0LI1LJ0LJ0LK0RC1RN0LF0RF1RP1RA0RN1RH1LI1RD0RP0RD0RL1RN??????",
+  "filename": "free17-288.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 129079,
+  "residual": 0,
+  "by_kind": {},
+  "proof_sha256": "0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275"
+}

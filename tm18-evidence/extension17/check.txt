@@ -1,0 +1,11 @@
+Command  python -B portable17.py
+checked O S 3 62786 {'C': 48864, 'F': 5406, 'D': 8192, 'R': 304, 'N': 20}
+checked O F 3 50511 {'D': 1061, 'C': 43598, 'F': 5852}
+checked O H 3 158095 {'C': 144827, 'D': 13132, 'F': 50, 'R': 86}
+checked O L 3 717010 {'C': 687632, 'D': 22680, 'F': 6289, 'R': 407, 'N': 2}
+O2 17 398210688 147 {'C': 135, 'D': 11, 'F': 1}
+O3 17 375371180928 1031082 {'C': 959679, 'F': 23710, 'D': 46859, 'R': 812, 'N': 22}
+other2 289 6577943040 805 {'D': 166, 'C': 631, 'F': 7, 'R': 1}
+Tables with possible unused halts 15510976417 11917917910945
+Matched all 306 auxiliary direct cases and 949 residual rows.
+PASS Python certificates (no C enumeration requested)

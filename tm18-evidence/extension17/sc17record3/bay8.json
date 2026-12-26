@@ -1,0 +1,16 @@
+{
+  "case": 8,
+  "centre": "0RK1RM---0LJ1RC1RL0LN0RD1LP1LE1LQ1RF0LP1LG0RH1LN0LI1LB0RC1RM0LF0RF1RO1RP0RM1RH1LI1RD0RO0RD0RA1LG0LF0LE??????",
+  "filename": "new17-3-8.log",
+  "ball": 2,
+  "covered": 13810134528,
+  "examined": 224644995,
+  "residual": 158095,
+  "by_kind": {
+    "C": 144827,
+    "D": 13132,
+    "F": 50,
+    "R": 86
+  },
+  "proof_sha256": "5bf0f8cd4a9fe62ca32e262bcb1c48a3a811055c75217a5aa17da7b6143df090"
+}

@@ -1,0 +1,2 @@
+64 shards, complete assignments 1231128825 residual 19524 Counter({'exact': 11217, 'dfa': 5683, 'escape': 2576, 'rev': 48})
+PASS certificates (C enumeration not rerun)

@@ -1,0 +1,13 @@
+{
+  "case": 193,
+  "centre": "1RN1RP---1LM1RC1RA0LM0RD1LP1LE1LQ1RF0LP1LG0LH1LI0LI0LJ0RC1RL0LF0RF0RL1RB1LH1RD0RN0RD0RK1RL0RO1LG0LF0LE??????",
+  "filename": "free17-193.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 128014,
+  "residual": 2,
+  "by_kind": {
+    "C": 2
+  },
+  "proof_sha256": "b296192ad2577b988a9fc1d46828239184e4ee4f38d20a9736b1c85fe1366e04"
+}

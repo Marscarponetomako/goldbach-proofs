@@ -1,0 +1,13 @@
+{
+  "case": 5,
+  "centre": "0RK1RM---1LB1RC1RL0LN0RD1LP1LE1LQ1RF0RG1LN0LH1LI0LI0LJ0RC1RM0LF0RF1RO1RP0RM1RG1LH1RD0RO0RD0RA1LB0LF0LE??????",
+  "filename": "new17-2-5.log",
+  "ball": 1,
+  "covered": 12151296,
+  "examined": 95070,
+  "residual": 1,
+  "by_kind": {
+    "F": 1
+  },
+  "proof_sha256": "3955e29e114b18d290107643e39236ba9987ef60844c9581c9c11d3d485d1186"
+}

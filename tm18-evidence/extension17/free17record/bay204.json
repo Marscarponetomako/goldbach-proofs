@@ -1,0 +1,11 @@
+{
+  "case": 204,
+  "centre": "0RA1RH---???1RC1RM0LN0RD1LQ1LE1LR1RF0LQ1LG0RH1LN0LI1LJ0LJ0LK0RC1RA0LF0RF1RO1RQ1LI1RD0RO0RD0RL1RA0RP1LG0LF0LE",
+  "filename": "free17-204.log",
+  "ball": 2,
+  "covered": 203789952,
+  "examined": 1587135,
+  "residual": 0,
+  "by_kind": {},
+  "proof_sha256": "0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275"
+}
